@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover handcrafted luxury scented candles by Gilded Moon. Made by hand, lit by heart.">
+  <title>Gilded Moon | Handcrafted Luxury Candles</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ivory: #F8F5EF;
+      --sand: #E8DDCC;
+      --champagne: #C8AD83;
+      --gold: #A88A59;
+      --brown: #463B30;
+      --white: #FFFFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--ivory);
+      color: var(--brown);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 82px;
+      padding: 18px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--ivory);
+      border-bottom: 1px solid rgba(70,59,48,0.12);
+    }
+
+    .brand {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 34px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: var(--brown);
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: var(--brown);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 650px;
+      padding: 100px 7%;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(35,29,24,0.72), rgba(35,29,24,0.12)),
+        url("https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=2000&q=85");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: clamp(48px, 7vw, 82px);
+      font-weight: 500;
+      line-height: 1.05;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      max-width: 520px;
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+
+    .primary-button {
+      display: inline-block;
+      padding: 15px 28px;
+      background: var(--champagne);
+      color: var(--brown);
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      transition: 0.3s;
+    }
+
+    .primary-button:hover {
+      background: var(--white);
+    }
+
+    section {
+      padding: 90px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-heading h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 46px;
+      font-weight: 500;
+    }
+
+    .section-heading p {
+      margin-top: 8px;
+      color: #827768;
+      font-size: 14px;
+    }
+
+    .collections {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .collection-card {
+      min-height: 390px;
+      position: relative;
+      overflow: hidden;
+      background: var(--sand);
+    }
+
+    .collection-card img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s;
+    }
+
+    .collection-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .collection-card h3 {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 50px 20px 22px;
+      color: var(--white);
+      font-family: "Cormorant Garamond", serif;
+      font-size: 28px;
+      font-weight: 500;
+      background: linear-gradient(transparent, rgba(30,25,20,0.75));
+    }
+
+    .about {
+      background: var(--sand);
+      text-align: center;
+    }
+
+    .about-content {
+      max-width: 720px;
+      margin: auto;
+    }
+
+    .about h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 46px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    .about p {
+      color: #66594a;
+      font-size: 15px;
+    }
+
+    footer {
+      padding: 45px 7%;
+      text-align: center;
+      background: var(--brown);
+      color: var(--ivory);
+    }
+
+    footer h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 32px;
+      font-weight: 500;
+    }
+
+    footer p {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--sand);
+    }
+
+    @media (max-width: 800px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero {
+        min-height: 560px;
+        padding: 75px 7%;
+      }
+
+      .collections {
+        grid-template-columns: 1fr;
+      }
+
+      .collection-card,
+      .collection-card img {
+        height: 350px;
+        min-height: 350px;
+      }
+
+      section {
+        padding: 65px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">Gilded Moon</div>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#collections">COLLECTIONS</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Handcrafted with love</div>
+        <h1>Light up your little moments.</h1>
+        <p>Discover the art of handcrafted candles. Thoughtfully designed, beautifully scented and made to bring warmth to your spaces.</p>
+        <a class="primary-button" href="#collections">EXPLORE COLLECTION</a>
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="section-heading">
+        <h2>Our Collections</h2>
+        <p>A little luxury, handcrafted just for you.</p>
+      </div>
+
+      <div class="collections">
+        <article class="collection-card">
+          <img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?auto=format&fit=crop&w=900&q=85" alt="Decorative candles">
+          <h3>Floral & Decorative</h3>
+        </article>
+
+        <article class="collection-card">
+          <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=85" alt="Luxury jar candles">
+          <h3>Luxury Jar Candles</h3>
+        </article>
+
+        <article class="collection-card">
+          <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=900&q=85" alt="Handcrafted scented candles">
+          <h3>Dessert & Seasonal</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-content">
+        <h2>Made by hand, lit by heart.</h2>
+        <p>At Gilded Moon, every candle is thoughtfully handcrafted to bring warmth, beauty and a little luxury into everyday moments.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Gilded Moon</h2>
+    <p>Made by hand, lit by heart.</p>
+    <p>Instagram: @a_gilded_moon</p>
+  </footer>
+
+</body>
+</html>
