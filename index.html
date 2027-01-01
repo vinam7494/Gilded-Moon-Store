@@ -228,37 +228,61 @@ nav a:hover {
       color: var(--sand);
     }
 
-    @media (max-width: 800px) {
-      header {
-        flex-direction: column;
-        gap: 15px;
-      }
 
-      nav {
-        gap: 16px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
+@media (max-width: 800px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
 
-      .hero {
-        min-height: 560px;
-        padding: 75px 7%;
-      }
+  nav {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 
-      .collections {
-        grid-template-columns: 1fr;
-      }
+  .hero {
+    min-height: 650px;
+    padding: 75px 7%;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(35, 29, 24, 0.82),
+        rgba(35, 29, 24, 0.35)
+      ),
+      url("Gilded Moon Candle Still Life.png");
+    background-size: cover;
+    background-position: 25% center;
+  }
 
-      .collection-card,
-      .collection-card img {
-        height: 350px;
-        min-height: 350px;
-      }
+  .hero-content {
+    max-width: 100%;
+  }
 
-      section {
-        padding: 65px 7%;
-      }
-    }
+  .hero h1 {
+    font-size: 48px;
+    line-height: 1.12;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .collections {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-card,
+  .collection-card img {
+    height: 350px;
+    min-height: 350px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+}
+
   </style>
 </head>
 
